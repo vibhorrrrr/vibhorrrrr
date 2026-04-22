@@ -67,7 +67,7 @@ My primary focus lies in **Data Science** and **Machine Learning**, with a parti
 <!-- SYSTEM LOGS (WORK EXPERIENCE) -->
 ## 📟 `[ OPERATIONAL_HISTORY ]`
 
-### **PREDIXEN.AI** | *AI Research Engineer*
+### **GENAAR.AI** | *AI Research Engineer*
 `2025.12 — PRESENT`
 > **Architecting Stochastic Decision Systems.**
 > - Engineered the core architecture of a Stochastic Decision Support System to model complex, non-linear market dynamics.
