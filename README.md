@@ -84,23 +84,8 @@ Overall, blind-run noise fell from **33 spurious edges to 2 defensible ones**.
 
 ### How a causal graph changed the answer
 
-```mermaid
-flowchart LR
-    S[Marketplace sale events] -->|plus 14 percent| R((Revenue))
-    S --> O[Orders] --> R
-    R -.->|budgets react 4 weeks later| A[Ad spend]
-    A -.->|near zero once sales are controlled| R
-    F[Hidden fees, 34 percent] -->|turns ROAS negative| P[Ad profit]
-    A --> P
-    classDef key fill:#f0b440,color:#1a1405,stroke:#f0b440
-    classDef good fill:#13261b,color:#e9ede9,stroke:#5bc98a
-    classDef bad fill:#2a1512,color:#e9ede9,stroke:#ef6b5b
-    class R key
-    class S good
-    class F bad
-```
+<img src="assets/dag.svg" alt="Causal graph: sale events drive revenue; ad budgets follow revenue with near-zero effect once sales are controlled; hidden fees of 34% turn ad ROAS negative" width="100%" />
 
-<sub>Correlation said "ads drive revenue". The graph showed the arrow pointing the other way: sale events drove revenue, and ad budgets followed the sales.</sub>
 
 <br/>
 
