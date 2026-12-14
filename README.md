@@ -1,41 +1,107 @@
 <div align="center">
 
-<img src="assets/hero.svg" alt="Vibhor Joshi: data scientist building simulations that reason about second-order effects" width="100%" />
+<img src="assets/hero.svg" alt="Vibhor Joshi, M.Sc. Data Science at Philipps-Universität Marburg: I build simulations that reason about second-order effects" width="100%" />
 
 <br/>
 
-<a href="https://linkedin.com/in/vibhorjoshi"><img src="https://img.shields.io/badge/LinkedIn-vibhorjoshi-0a66c2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="https://portfolio-main-rust-eta.vercel.app"><img src="https://img.shields.io/badge/Portfolio-visit-f0b440?style=flat-square&logo=vercel&logoColor=black" alt="Portfolio"/></a>
-<a href="mailto:jvibhor74@gmail.com"><img src="https://img.shields.io/badge/Email-jvibhor74%40gmail.com-ea4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
-<img src="https://img.shields.io/badge/Open_to-research_%26_ML_roles-5bc98a?style=flat-square" alt="Open to research and ML roles"/>
+<a href="https://www.vibhorjoshi.engineer"><img src="https://img.shields.io/badge/vibhorjoshi.engineer-0b0d0c?style=for-the-badge&logo=googlechrome&logoColor=f0b440" alt="Website"/></a>
+<a href="https://linkedin.com/in/vibhorjoshi"><img src="https://img.shields.io/badge/LinkedIn-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:jvibhor74@gmail.com"><img src="https://img.shields.io/badge/Email-ea4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+<img src="https://img.shields.io/badge/Open_to-Werkstudent_roles_in_Germany-5bc98a?style=for-the-badge" alt="Open to Werkstudent roles in Germany"/>
 
 <br/><br/>
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=900&color=F0B440&center=true&vCenter=true&width=720&lines=First-order+thinking+breaks+in+complex+systems.;So+I+simulate+the+second+and+third+orders.;Monte+Carlo+%C2%B7+causal+inference+%C2%B7+multi-agent+ML" alt="Typing intro" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2600&pause=1000&color=F0B440&center=true&vCenter=true&width=760&lines=Correlation+tells+you+what+happened.;Causal+models+tell+you+why.;Simulation+tells+you+what+happens+next." alt="Correlation tells you what happened. Causal models tell you why. Simulation tells you what happens next." /></a>
 
 </div>
 
 <br/>
 
-### 👋 Hi, I'm Vibhor
+## 👋 Hi, I'm Vibhor
 
-I'm an **AI Research Engineer at [Genaar.ai](#-experience)** and a **B.Tech Data Science** student (CGPA 9.0), with a **Minor in Modern Machine Learning from IIIT Hyderabad**.
+I'm an **M.Sc. Data Science student at Philipps-Universität Marburg** 🇩🇪. Before that I was the **Founding AI Engineer at GENAAR**, where I built a causal decision engine end to end: causal discovery, Bayesian structural models, 10,000-sample Monte Carlo do-calculus and MCTS planning. It also had a Claude layer under one strict rule: **the LLM never generates a number.**
 
-I like problems where the obvious answer is wrong. Pour more money into ads, and churn quietly eats the gain. Pit one lap early, and traffic costs you the race. My work turns those hunches into **simulations you can interrogate**: stochastic models, causal graphs, and Monte Carlo engines that show the *distribution* of outcomes, not a single guess.
+I'm drawn to problems where the obvious answer is wrong. Double the ad budget and churn quietly eats the gain. Pit one lap early and traffic costs you the race. Discount harder and revenue falls. I turn those hunches into **models you can interrogate**, which show a *distribution* of outcomes instead of a single confident guess.
 
 ```python
-vibhor = {
-    "now":        "Stochastic decision systems @ Genaar.ai",
-    "thinks_in":  ["probability", "causal DAGs", "game theory", "feedback loops"],
-    "ships":      ["simulation engines", "ML pipelines", "full-stack research tools"],
-    "published":  ["IDCIoT 2025", "IETACS 2025"],
-    "ask_me_about": "why your forecast should be a fan chart",
-}
+class Vibhor:
+    studying   = "M.Sc. Data Science @ Philipps-Universität Marburg (since Oct 2026)"
+    previously = "Founding AI Engineer @ GENAAR: causal inference + LLM systems"
+    toolkit    = ["causal discovery", "Bayesian SCMs", "Monte Carlo", "MCTS", "RAG", "multi-agent LLMs"]
+    published  = ["IETACS 2025", "IDCIoT 2025", "ICNARI 2026 (talk)"]
+    speaks     = {"English": "IELTS 7.5", "Marathi": "native", "German": "A1, learning", "Japanese": "JLPT N5"}
+
+    def ask_me_about(self):
+        return "why your forecast should be a fan chart, not a line"
 ```
 
 <br/>
 
-## 🚀 Flagship projects
+## 🧠 Selected work: GENAAR
+
+<img src="assets/impact.svg" alt="GENAAR impact: 375K+ rows unified, revenue model R² from 0.01 to 0.30, spurious causal edges cut from 33 to 2, 10,000-sample Monte Carlo per do-calculus query" width="100%" />
+
+GENAAR is a decision-intelligence platform that answers *"what happens if we do X?"* for consumer brands. I built its **7-phase causal engine** and then ran it on a live pilot with an Indian D2C beauty brand that sells across Amazon, Flipkart and Meesho.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**🔧 The engine**
+- **Causal discovery** (PC, FCI, Granger) produces a weighted DAG. **Per-customer SCMs** are then fitted with OLS and Bayesian PyMC.
+- A **Monte Carlo do-calculus** layer gives P10/P50/P90 outcomes, survival curves and ROI-ranked leverage sweeps.
+- **MCTS planning** turns those into optimal multi-month *Decision Contracts*.
+- A **refutation harness** blocks any causal edge that scores below 85% robustness.
+- **Claude** proposes graphs, interprets SCMs and parses "what-if" questions, but every figure comes from the math engine.
+
+</td>
+<td width="50%" valign="top">
+
+**🔍 What the pilot found**
+- **Ads didn't explain revenue** (R² ≈ 0.01) because budgets *chased* sales. A **promotion calendar** built only from public sale dates matched all of the top 5 revenue weeks and lifted R² to **0.30**.
+- **Price elasticity of −0.2 to −0.4.** I caught a −0.97 artefact caused by duplicate listings cannibalising each other, so the honest conclusion was that discounts destroy revenue.
+- **Hidden marketplace fees:** settlement data showed a **34% effective take rate** against **0% stated commission**, enough to turn Amazon ads from profitable to loss-making.
+- **Recommendations:** an estimated **₹27 L of ad spend freed** and **up to ₹80 L in added sales**, from incremental ROAS measured with instrumental-variable (IV) and lagged regressions.
+
+</td>
+</tr>
+</table>
+
+<details>
+<summary><b>The bugs I caught in the engine itself</b></summary>
+<br/>
+
+- **AOV aggregation bug:** the pipeline *summed* average order values across marketplace files (₹594 vs a true ₹167.5). The fix applies to every client that uploads more than one file.
+- **Accounting identity:** discovery promoted the identity `Revenue = Orders × AOV` as its top causal edge. The fix tags derived metrics so they are excluded.
+- **Price fields:** Flipkart price fields are line totals, not unit prices. Fixing this removed an **18.7% revenue overstatement**.
+- **Boundary weeks:** partial weeks at the edges inflated one channel's ad correlation from **+0.03 to +0.32**. That fabricated signal is gone.
+- **Grain:** I rebuilt the panel at daily grain, going from 4.1 to **18.2 rows per parameter**, with zero identities and VIFs no longer above 80.
+- **LLM review:** the review layer gave different verdicts on the same borderline edge across runs. I flagged this for regression testing.
+
+Overall, blind-run noise fell from **33 spurious edges to 2 defensible ones**.
+
+</details>
+
+### How a causal graph changed the answer
+
+```mermaid
+flowchart LR
+    S["🗓️ Marketplace sale events"] -->|"+14% revenue"| R(("Revenue"))
+    S --> O["Orders"] --> R
+    R -.->|"budgets react 4 weeks later"| A["📣 Ad spend"]
+    A -.->|"≈ 0 once sales are controlled"| R
+    F["💸 Hidden fees, 34%"] -->|"turns ROAS negative"| P["Ad profit"]
+    A --> P
+    style R fill:#f0b440,color:#1a1405,stroke:#f0b440
+    style S fill:#13261b,color:#e9ede9,stroke:#5bc98a
+    style F fill:#2a1512,color:#e9ede9,stroke:#ef6b5b
+```
+
+<sub>Correlation said "ads drive revenue". The graph showed the arrow pointing the other way: sale events drove revenue, and ad budgets followed the sales.</sub>
+
+<br/>
+
+## 🚀 Projects
 
 <table>
 <tr>
@@ -43,24 +109,24 @@ vibhor = {
 
 <a href="https://github.com/vibhorrrrr/fintel-ai"><img src="https://raw.githubusercontent.com/vibhorrrrr/fintel-ai/main/docs/home.webp" alt="Fintel" width="100%"/></a>
 
-### [Fintel](https://github.com/vibhorrrrr/fintel-ai) · quant research for the NIFTY 50
-Factor scores, a three-model fair-value ensemble with a **reverse DCF**, 2,000-path **block-bootstrap** risk ranges and a **walk-forward backtest** for all 50 index stocks, refreshed daily from live NSE data.
+### [Fintel](https://github.com/vibhorrrrr/fintel-ai)
+**Quant research for the NIFTY 50.** Five-factor scores, a three-model fair-value ensemble with a **reverse DCF**, 2,000-path **block-bootstrap** risk ranges and a **walk-forward backtest**, refreshed daily from NSE data.
 
-`20.0% CAGR vs 8.9% NIFTY in backtest` · `12 engine tests`
+`20.0% CAGR vs 8.9% NIFTY (backtest)` `12 engine tests`
 
-[**Live demo →**](https://fintel-ai.onrender.com) &nbsp; ![Next.js](https://img.shields.io/badge/-Next.js_16-000?style=flat-square&logo=nextdotjs) ![TS](https://img.shields.io/badge/-TypeScript-3178c6?style=flat-square&logo=typescript&logoColor=white)
+[**▶ Live demo**](https://fintel-ai.onrender.com) · Next.js 16 · TypeScript
 
 </td>
 <td width="50%" valign="top">
 
 <a href="https://github.com/vibhorrrrr/SecondOrder"><img src="https://raw.githubusercontent.com/vibhorrrrr/SecondOrder/main/docs/images/home.webp" alt="SecondOrder" width="100%"/></a>
 
-### [SecondOrder](https://github.com/vibhorrrrr/SecondOrder) · what happens after the obvious effect
-A stock-and-flow simulator of a SaaS company with five switchable **feedback loops**. It splits every decision into first-, second- and third-order effects by loop ablation on shared random scenarios.
+### [SecondOrder](https://github.com/vibhorrrrr/SecondOrder)
+**What happens after the obvious effect.** A stock-and-flow simulator of a SaaS company with five switchable **feedback loops**. **Loop ablation** on shared random scenarios splits each decision into first-, second- and third-order effects.
 
-`2× ad spend: +$480k first order, −$912k second order → net −$462k`
+`2× ads: +$480k → −$912k → net −$462k`
 
-[**Live demo →**](https://second-order-45sf.onrender.com) &nbsp; ![React](https://img.shields.io/badge/-React_19-20232a?style=flat-square&logo=react) ![TS](https://img.shields.io/badge/-TypeScript-3178c6?style=flat-square&logo=typescript&logoColor=white)
+[**▶ Live demo**](https://second-order-45sf.onrender.com) · React 19 · TypeScript
 
 </td>
 </tr>
@@ -69,41 +135,49 @@ A stock-and-flow simulator of a SaaS company with five switchable **feedback loo
 
 <a href="https://github.com/vibhorrrrr/F1-Intelligence-Suite"><img src="https://raw.githubusercontent.com/vibhorrrrr/F1-Intelligence-Suite/main/docs/images/strategy.webp" alt="F1 Intelligence Suite" width="100%"/></a>
 
-### [F1 Intelligence Suite](https://github.com/vibhorrrrr/F1-Intelligence-Suite) · a pit wall in a browser
-A vectorised Monte Carlo race simulator with **exhaustive pit-strategy search**, tyre-cliff modelling, a 20-car replay, and a lap-time model trained on real telemetry from the OpenF1 API.
+### [F1 Intelligence Suite](https://github.com/vibhorrrrr/F1-Intelligence-Suite)
+**A pit wall in a browser.** A vectorised Monte Carlo race simulator with **exhaustive pit-strategy search**, tyre-cliff modelling, a 20-car replay and a lap-time model trained on real OpenF1 telemetry.
 
-`0.733s lap MAE vs 0.990s baseline across 5,991 laps` · `⭐ 7`
+`0.733s lap MAE vs 0.990s baseline · 5,991 laps` `⭐ 7`
 
-[**Live demo →**](https://f1-intelligence-suite.onrender.com) &nbsp; ![Python](https://img.shields.io/badge/-Python-3776ab?style=flat-square&logo=python&logoColor=white) ![Dash](https://img.shields.io/badge/-Plotly_Dash-3f4f75?style=flat-square&logo=plotly)
+[**▶ Live demo**](https://f1-intelligence-suite.onrender.com) · Python · Plotly Dash
 
 </td>
 <td width="50%" valign="top">
 
-<a href="https://github.com/vibhorrrrr/Omnitrix-Chronicles"><img src="https://raw.githubusercontent.com/vibhorrrrr/Omnitrix-Chronicles/main/docs/screenshots/landing.png" alt="Omnitrix Chronicles" width="100%"/></a>
+<a href="https://github.com/vibhorrrrr/VAJRA"><img src="https://img.shields.io/badge/⚖️_VAJRA-Multilingual_legal_RAG_on_WhatsApp-131715?style=for-the-badge&labelColor=f0b440" alt="VAJRA" /></a>
 
-### [Omnitrix Chronicles](https://github.com/vibhorrrrr/Omnitrix-Chronicles) · multiplayer tabletop RPG
-An open-source, browser-based tabletop RPG with alien transformations. It has server-side dice, turn-based combat, Game Master tools and a fully containerised stack.
+### [VAJRA](https://github.com/vibhorrrrr/VAJRA)
+**Legal help for India's new criminal laws** (BNS, BNSS, BSA), delivered over WhatsApp. Multilingual, citation-backed **RAG** with FAISS and MiniLM embeddings, a Flask and Twilio backend, and Gemini Flash, deployed on Render.
 
-`35 tests + 9-step end-to-end flow` · `strict TypeScript`
+`~7s median latency` `4.5 / 5 answer accuracy` `🎤 ICNARI 2026, NIT Patna`
 
-![Next.js](https://img.shields.io/badge/-Next.js-000?style=flat-square&logo=nextdotjs) ![Postgres](https://img.shields.io/badge/-PostgreSQL-4169e1?style=flat-square&logo=postgresql&logoColor=white) ![Docker](https://img.shields.io/badge/-Docker-2496ed?style=flat-square&logo=docker&logoColor=white)
+Python · FAISS · Flask · Twilio
+
+<br/>
+
+<a href="https://github.com/vibhorrrrr/Omnitrix-Chronicles"><img src="https://img.shields.io/badge/🟢_Omnitrix_Chronicles-Multiplayer_tabletop_RPG-131715?style=for-the-badge&labelColor=5bc98a" alt="Omnitrix Chronicles" /></a>
+
+### [Omnitrix Chronicles](https://github.com/vibhorrrrr/Omnitrix-Chronicles)
+An open-source, D&D-style browser RPG with server-side dice, turn-based combat and Game Master tools.
+
+`35 tests + 9-step E2E` · Next.js · PostgreSQL · Docker
 
 </td>
 </tr>
 </table>
 
 <details>
-<summary><b>More things I've built</b></summary>
+<summary><b>🧪 More: causal-inference labs, contract AI, simulations</b></summary>
 <br/>
 
-| Project | What it does | Stack |
-|---|---|---|
-| [ContractIQ](https://github.com/vibhorrrrr/ContractIQ) | Contract intelligence: risk analysis, clause extraction and executive summaries, with every finding traced to its source text | FastAPI · Next.js · PostgreSQL |
-| [VAJRA](https://github.com/vibhorrrrr/VAJRA) | AI legal assistant specialising in India's new criminal codes (BNS, BNSS, BSA) | Python · LLMs |
-| [counterfactual-lab](https://github.com/vibhorrrrr/counterfactual-lab) | Counterfactual analysis of interventions with Difference-in-Differences | Python · causal inference |
-| [placebo_causal_lab](https://github.com/vibhorrrrr/placebo_causal_lab) | Stress-tests Difference-in-Differences estimates with placebo and falsification tests against an explicit null | Python · causal inference |
-| [dating-retention-lab](https://github.com/vibhorrrrr/dating-retention-lab) | Simulates what happens when a dating app's matcher optimises for retention instead of relationships | Python · simulation |
-| [AI-ML-DS](https://github.com/vibhorrrrr/AI-ML-DS) | Data science and ML notebooks, from music analytics to world happiness | Jupyter · scikit-learn |
+| Project | What it shows |
+|---|---|
+| [counterfactual-lab](https://github.com/vibhorrrrr/counterfactual-lab) | Difference-in-Differences with parallel-trend checks and bootstrap CIs. It recovers a known effect of **+4.84 (95% CI 3.79–5.85)**. |
+| [placebo_causal_lab](https://github.com/vibhorrrrr/placebo_causal_lab) | Falsification by design: placebo-time and placebo-group tests against an **empirical null** built from 500+ fake interventions. |
+| [ContractIQ](https://github.com/vibhorrrrr/ContractIQ) | Contract AI that extracts 10 clause types, scores risk from 0 to 10 and traces every finding to verbatim source text. FastAPI, pgvector, Redis and Next.js, with GPT-4o and a Claude fallback. |
+| [dating-retention-lab](https://github.com/vibhorrrrr/dating-retention-lab) | A simulation of what happens when a dating app optimises its matcher for retention instead of relationships. |
+| [AI-ML-DS](https://github.com/vibhorrrrr/AI-ML-DS) | Notebooks from music analytics to world-happiness modelling. |
 
 </details>
 
@@ -111,68 +185,59 @@ An open-source, browser-based tabletop RPG with alien transformations. It has se
 
 ## 💼 Experience
 
-<table>
-<tr>
-<td width="72" align="center"><b>2025</b><br/><sub>now</sub></td>
-<td>
+| | Role | |
+|:--|:--|:--|
+| **Jun 2026 – Sep 2026** | **Founding AI Engineer · GENAAR** | Built the causal decision engine and led the D2C pilot (see above). |
+| **Dec 2025 – Jun 2026** | **AI Engineering Intern · GENAAR** | Unified multi-platform exports into modelling datasets, sanity-checked SCM fits and ran refutation QA before pilot onboarding. |
+| **Oct 2023 – Mar 2024** | **ML & Data Science Intern · Spedite** | Built a gradient-boosting cost model with **~15–20% lower RMSE** on 10K+ logistics records. |
 
-**AI Research Engineer · Genaar.ai**<br/>
-<sub>Stochastic decision systems</sub>
+## 📄 Publications and talks
 
-- Designed the core architecture of a **stochastic decision-support system** that models non-linear market dynamics.
-- Turned **game theory** and **causal inference** ideas into production simulation engines with the technical leadership.
-- Built a **causal-graph (DAG) layer** that reduces LLM hallucinations, and **MCTS** search for high-dimensional state spaces.
-
-</td>
-</tr>
-<tr>
-<td align="center"><b>2023</b><br/><sub>–2024</sub></td>
-<td>
-
-**Data Analyst & ML Engineer · Spedite**<br/>
-<sub>Logistics optimisation</sub>
-
-- Shipped a **gradient-boosting** model for delivery-cost estimation using vehicle efficiency, traffic and route features.
-- Cut **mean absolute error by 15%** with a reproducible training pipeline.
-
-</td>
-</tr>
-</table>
-
-## 📄 Research
-
-| Venue | Paper |
-|---|---|
-| **IETACS 2025** | *Adaptive Reasoning Collaboration: A Hybrid Intelligence Framework for Efficient Multi-Agent Reasoning* |
-| **IDCIoT 2025** | *Quantifying Effectiveness of Governmental Agriculture Policies using RNN-Transformer based Sentiment Analysis* |
-| **Copyright, 2024** | *A Novel Method for Detecting Alveolar Bone Loss using InceptionV3 & ResNet50* |
-
-## 🏆 Wins
-
-🥇 **1st place**, Pythathon &nbsp;·&nbsp; 🏆 **Grand Finalist**, Smart India Hackathon 2023 &nbsp;·&nbsp; 🚀 **Top 5**, Elevate '23 HackNow &nbsp;·&nbsp; 🧬 **Finalist**, Biomedical Hackathon
+- **Adaptive Reasoning Collaboration (ARC): A Hybrid Intelligence Framework for Efficient Multi-Agent Reasoning.** A. Das, A. Rajurkar, **V. Joshi**, C. Dhule, R. Agrawal, N. C. Morris. *IETACS 2025*, pp. 83–88.
+- **Quantifying Effectiveness of Governmental Agriculture Policies Using RNN-Transformer Based Sentiment Analysis.** **V. Joshi**, N. Yede, P. Parihar, C. Dhule, R. Agrawal, N. C. Morris. *IDCIoT 2025*, pp. 14–19.
+- 🎤 **VAJRA: a multilingual RAG framework for legal assistance.** Presented at *ICNARI 2026*, NIT Patna.
 
 ## 🎓 Education
 
-**B.Tech, Data Science** · G.H. Raisoni College of Engineering · CGPA **9.0**<br/>
-**Minor, Modern Machine Learning** · IIIT Hyderabad · 2023 – 2025
+| | |
+|:--|:--|
+| 🇩🇪 **M.Sc. Data Science** · Philipps-Universität Marburg | Oct 2026 – present |
+| 🇮🇳 **B.Tech, Data Science** · G H Raisoni College of Engineering, Nagpur · **CGPA 8.61 / 10** | 2022 – 2026 |
+| 🎓 **Minor, Modern Machine Learning** · iHub-Data, **IIIT Hyderabad** | completed Nov 2024 |
+| 🟩 **Fundamentals of Deep Learning** · NVIDIA DLI | Aug 2024 |
+
+## 🏆 Hackathons
+
+🏆 **Grand Finalist**, Smart India Hackathon 2023 (Kolkata) · 🥇 **1st place** Tech Vision and 🥈 **2nd place** Hackverse, TechnoVent 2K25 · 🥈 **Runner-up**, Elevate-23 (IEEE CS) · 🥇 **1st place**, Pythathon
 
 ## 🧰 Toolkit
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,cpp,java,ts,react,nextjs,nodejs,fastapi&theme=dark" alt="Languages and frameworks" /><br/>
-  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,postgres,docker,aws,linux,git&theme=dark" alt="ML and infrastructure" />
+  <img src="https://skillicons.dev/icons?i=python,r,cpp,java,ts,postgres,react,nextjs,fastapi,flask&theme=dark&perline=10" alt="Languages and frameworks" /><br/>
+  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,docker,aws,linux,git,github,vercel,vscode&theme=dark&perline=10" alt="ML and infrastructure" />
 </p>
 
-**Methods:** Monte Carlo simulation · causal inference (DAGs, DiD, placebo tests) · Bayesian and frequentist statistics · gradient boosting · deep learning (RNNs, transformers, CNNs) · multi-agent LLM systems · MCTS · stock-and-flow modelling
+| | |
+|:--|:--|
+| **Causal and probabilistic** | DoWhy · CausalML · PyMC · SCMs · PC / FCI / Granger discovery · DiD · IV · Monte Carlo · MCTS |
+| **Machine learning** | scikit-learn · PyTorch · TensorFlow · Transformers · gradient boosting · NLP |
+| **LLMs and GenAI** | Anthropic Claude · Gemini · RAG · FAISS · embeddings · multi-agent reasoning |
+| **Data and visualisation** | Pandas · NumPy · SQL · Plotly · Tableau · Power BI · Hadoop |
 
 ## 🐍 Contribution activity
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vibhorrrrr/vibhorrrrr/output/snake-dark.svg" />
-  <img alt="Contribution graph eaten by a snake" src="https://raw.githubusercontent.com/vibhorrrrr/vibhorrrrr/output/snake-light.svg" width="100%" />
+  <img alt="Contribution graph being eaten by a snake" src="https://raw.githubusercontent.com/vibhorrrrr/vibhorrrrr/output/snake-light.svg" width="100%" />
 </picture>
 
 <div align="center">
 <br/>
-<sub>Built with simulations, statistics and a healthy distrust of single-number forecasts.<br/>If something here is interesting, <a href="https://linkedin.com/in/vibhorjoshi">say hi on LinkedIn</a>.</sub>
+
+**Working student roles in data science, ML or causal analytics in Germany: let's talk.**
+
+<a href="mailto:jvibhor74@gmail.com">Email</a> · <a href="https://linkedin.com/in/vibhorjoshi">LinkedIn</a> · <a href="https://www.vibhorjoshi.engineer">Website</a>
+
+<sub>GENAAR figures are model estimates from a client pilot, shared without client identifiers.</sub>
+
 </div>

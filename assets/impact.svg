@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="GENAAR impact: 375K+ rows unified, model R² from 0.01 to 0.30, spurious causal edges cut from 33 to 2, 10,000-sample Monte Carlo do-calculus">
+<style>
+  .f { opacity: 0; animation: up .8s cubic-bezier(.2,.8,.2,1) forwards; }
+  @keyframes up { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+  .sans { font-family: "Segoe UI", -apple-system, "Helvetica Neue", Helvetica, Arial, sans-serif; }
+  .mono { font-family: ui-monospace, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace; }
+</style>
+<rect width="1200" height="300" rx="18" fill="#0b0d0c"/>
+<text x="48" y="52" class="mono" font-size="13" letter-spacing="2.2" fill="#f0b440">GENAAR · FOUNDING AI ENGINEER · CAUSAL DECISION ENGINE</text>
+<text x="1152" y="52" text-anchor="end" class="mono" font-size="12" fill="#56605a">pilot: Indian D2C beauty brand</text>
+<g class="f" style="animation-delay:0.25s">
+  <rect x="48" y="92" width="262" height="168" rx="14" fill="#131715" stroke="#222925"/>
+  <rect x="48" y="92" width="4" height="168" rx="2" fill="#f0b440" opacity=".9"/>
+  <text x="72" y="150" class="mono" font-size="34" font-weight="600" fill="#e9ede9" letter-spacing="-1">375K+</text>
+  <text x="72" y="180" class="sans" font-size="15" font-weight="600" fill="#f0b440">rows unified</text>
+  <text x="72" y="212" class="sans" font-size="13.5" fill="#8b968f">Amazon · Flipkart · Meesho</text>
+  <text x="72" y="232" class="sans" font-size="13.5" fill="#8b968f">Google · Meta ads</text>
+</g><g class="f" style="animation-delay:0.40s">
+  <rect x="326" y="92" width="262" height="168" rx="14" fill="#131715" stroke="#222925"/>
+  <rect x="326" y="92" width="4" height="168" rx="2" fill="#f0b440" opacity=".9"/>
+  <text x="350" y="150" class="mono" font-size="30" font-weight="600" fill="#e9ede9" letter-spacing="-1">0.01 → 0.30</text>
+  <text x="350" y="180" class="sans" font-size="15" font-weight="600" fill="#f0b440">revenue model R²</text>
+  <text x="350" y="212" class="sans" font-size="13.5" fill="#8b968f">from a promo calendar built</text>
+  <text x="350" y="232" class="sans" font-size="13.5" fill="#8b968f">on public sale dates only</text>
+</g><g class="f" style="animation-delay:0.55s">
+  <rect x="604" y="92" width="262" height="168" rx="14" fill="#131715" stroke="#222925"/>
+  <rect x="604" y="92" width="4" height="168" rx="2" fill="#f0b440" opacity=".9"/>
+  <text x="628" y="150" class="mono" font-size="34" font-weight="600" fill="#e9ede9" letter-spacing="-1">33 → 2</text>
+  <text x="628" y="180" class="sans" font-size="15" font-weight="600" fill="#f0b440">spurious causal edges</text>
+  <text x="628" y="212" class="sans" font-size="13.5" fill="#8b968f">after fixing 6+ defects in</text>
+  <text x="628" y="232" class="sans" font-size="13.5" fill="#8b968f">the discovery engine</text>
+</g><g class="f" style="animation-delay:0.70s">
+  <rect x="882" y="92" width="262" height="168" rx="14" fill="#131715" stroke="#222925"/>
+  <rect x="882" y="92" width="4" height="168" rx="2" fill="#f0b440" opacity=".9"/>
+  <text x="906" y="150" class="mono" font-size="34" font-weight="600" fill="#e9ede9" letter-spacing="-1">10,000</text>
+  <text x="906" y="180" class="sans" font-size="15" font-weight="600" fill="#f0b440">Monte Carlo samples</text>
+  <text x="906" y="212" class="sans" font-size="13.5" fill="#8b968f">per do-calculus query,</text>
+  <text x="906" y="232" class="sans" font-size="13.5" fill="#8b968f">P10 / P50 / P90 outcomes</text>
+</g>
+</svg>
