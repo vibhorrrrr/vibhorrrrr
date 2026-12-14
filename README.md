@@ -86,15 +86,18 @@ Overall, blind-run noise fell from **33 spurious edges to 2 defensible ones**.
 
 ```mermaid
 flowchart LR
-    S["🗓️ Marketplace sale events"] -->|"+14% revenue"| R(("Revenue"))
-    S --> O["Orders"] --> R
-    R -.->|"budgets react 4 weeks later"| A["📣 Ad spend"]
-    A -.->|"≈ 0 once sales are controlled"| R
-    F["💸 Hidden fees, 34%"] -->|"turns ROAS negative"| P["Ad profit"]
+    S[Marketplace sale events] -->|plus 14 percent| R((Revenue))
+    S --> O[Orders] --> R
+    R -.->|budgets react 4 weeks later| A[Ad spend]
+    A -.->|near zero once sales are controlled| R
+    F[Hidden fees, 34 percent] -->|turns ROAS negative| P[Ad profit]
     A --> P
-    style R fill:#f0b440,color:#1a1405,stroke:#f0b440
-    style S fill:#13261b,color:#e9ede9,stroke:#5bc98a
-    style F fill:#2a1512,color:#e9ede9,stroke:#ef6b5b
+    classDef key fill:#f0b440,color:#1a1405,stroke:#f0b440
+    classDef good fill:#13261b,color:#e9ede9,stroke:#5bc98a
+    classDef bad fill:#2a1512,color:#e9ede9,stroke:#ef6b5b
+    class R key
+    class S good
+    class F bad
 ```
 
 <sub>Correlation said "ads drive revenue". The graph showed the arrow pointing the other way: sale events drove revenue, and ad budgets followed the sales.</sub>
