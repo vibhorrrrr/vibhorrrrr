@@ -164,7 +164,7 @@ An open-source, D&D-style browser RPG with server-side dice, turn-based combat a
 | [Solar Flare Detector](https://github.com/Agilesh23/SFD-Solar-Flare-Detector) | Space-weather pipeline on ISRO Aditya-L1 telemetry: a physics solver for GOES-equivalent flux, flare nowcasting, LSTM + gradient-boosting forecasts and KS/TSS drift monitoring. *Built with @Agilesh23.* [▶ demo](https://github.com/Agilesh23/SFD-Solar-Flare-Detector#readme) |
 | [counterfactual-lab](https://github.com/vibhorrrrr/counterfactual-lab) | Difference-in-Differences with parallel-trend checks and bootstrap CIs. It recovers a known effect of **+4.84 (95% CI 3.79–5.85)**. |
 | [placebo_causal_lab](https://github.com/vibhorrrrr/placebo_causal_lab) | Falsification by design: placebo-time and placebo-group tests against an **empirical null** built from 500+ fake interventions. |
-| [ContractIQ](https://github.com/vibhorrrrr/ContractIQ) | Contract AI that extracts 10 clause types, scores risk from 0 to 10 and traces every finding to verbatim source text. FastAPI, pgvector, Redis and Next.js, with GPT-4o and a Claude fallback. |
+| [ContractIQ](https://github.com/vibhorrrrr/ContractIQ) | Contract risk review in the browser: 21 red-flag rules with verbatim evidence, perspective-aware scoring and a Claude review whose quotes are verified against the text. [▶ live](https://contract-iq-sooty.vercel.app) |
 | [dating-retention-lab](https://github.com/vibhorrrrr/dating-retention-lab) | A simulation of what happens when a dating app optimises its matcher for retention instead of relationships. |
 | [AI-ML-DS](https://github.com/vibhorrrrr/AI-ML-DS) | Notebooks from music analytics to world-happiness modelling. |
 
