@@ -161,7 +161,7 @@ An open-source, D&D-style browser RPG with server-side dice, turn-based combat a
 
 | Project | What it shows |
 |---|---|
-| [Solar Flare Detector](https://github.com/Agilesh23/SFD-Solar-Flare-Detector) | Space-weather pipeline on ISRO Aditya-L1 telemetry: a physics solver for GOES-equivalent flux, flare nowcasting, LSTM + gradient-boosting forecasts and KS/TSS drift monitoring. *Built with @Agilesh23.* |
+| [Solar Flare Detector](https://github.com/Agilesh23/SFD-Solar-Flare-Detector) | Space-weather pipeline on ISRO Aditya-L1 telemetry: a physics solver for GOES-equivalent flux, flare nowcasting, LSTM + gradient-boosting forecasts and KS/TSS drift monitoring. *Built with @Agilesh23.* [▶ demo](https://github.com/Agilesh23/SFD-Solar-Flare-Detector#readme) |
 | [counterfactual-lab](https://github.com/vibhorrrrr/counterfactual-lab) | Difference-in-Differences with parallel-trend checks and bootstrap CIs. It recovers a known effect of **+4.84 (95% CI 3.79–5.85)**. |
 | [placebo_causal_lab](https://github.com/vibhorrrrr/placebo_causal_lab) | Falsification by design: placebo-time and placebo-group tests against an **empirical null** built from 500+ fake interventions. |
 | [ContractIQ](https://github.com/vibhorrrrr/ContractIQ) | Contract AI that extracts 10 clause types, scores risk from 0 to 10 and traces every finding to verbatim source text. FastAPI, pgvector, Redis and Next.js, with GPT-4o and a Claude fallback. |
