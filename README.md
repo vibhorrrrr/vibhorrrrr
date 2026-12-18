@@ -114,7 +114,7 @@ Overall, blind-run noise fell from **33 spurious edges to 2 defensible ones**.
 
 `20.0% CAGR vs 8.9% NIFTY (backtest)` `12 engine tests`
 
-[**▶ Live demo**](https://fintel-ai.onrender.com) · Next.js 16 · TypeScript
+[**▶ Live demo**](https://fintel-vibhor.vercel.app) · Next.js 16 · TypeScript
 
 </td>
 </tr>
