@@ -147,9 +147,11 @@ Python · FAISS · Flask · Twilio
 <a href="https://github.com/vibhorrrrr/Omnitrix-Chronicles"><img src="https://img.shields.io/badge/🟢_Omnitrix_Chronicles-Multiplayer_tabletop_RPG-131715?style=for-the-badge&labelColor=5bc98a" alt="Omnitrix Chronicles" /></a>
 
 ### [Omnitrix Chronicles](https://github.com/vibhorrrrr/Omnitrix-Chronicles)
-An open-source, D&D-style browser RPG with server-side dice, turn-based combat and Game Master tools.
+**A multiplayer tabletop RPG you can play with friends.** Characters and alien transformations, turn-based combat with **server-rolled dice** and enemy AI, and a **Game Master toolkit** (narration, NPCs, quest chains, group encounters). A sequence-numbered event log lets dropped players recover exactly what they missed.
 
-`35 tests + 9-step E2E` · Next.js · PostgreSQL · Docker
+`118 tests` `full campaign run in CI` `demo campaign included`
+
+[**▶ Play live**](https://omnitrix-chronicles.vercel.app) · Next.js 16 · PostgreSQL · Socket.IO
 
 </td>
 </tr>
