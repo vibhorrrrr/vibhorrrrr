@@ -149,7 +149,7 @@ Python · FAISS · Flask · Twilio
 ### [Omnitrix Chronicles](https://github.com/vibhorrrrr/Omnitrix-Chronicles)
 **A multiplayer tabletop RPG you can play with friends.** Characters and alien transformations, turn-based combat with **server-rolled dice** and enemy AI, and a **Game Master toolkit** (narration, NPCs, quest chains, group encounters). A sequence-numbered event log lets dropped players recover exactly what they missed.
 
-`118 tests` `full campaign run in CI` `demo campaign included`
+`119 tests` `full campaign run in CI` `demo campaign included`
 
 [**▶ Play live**](https://omnitrix-chronicles.vercel.app) · Next.js 16 · PostgreSQL · Socket.IO
 
