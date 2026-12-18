@@ -182,9 +182,7 @@ Python · PyTorch · FastAPI
 
 FastAPI · PostgreSQL + pgvector · React · Claude / Gemini
 
-<a href="assets/fovea-order-desk.webp"><img src="assets/fovea-order-desk.webp" alt="Fovea Order Desk: order slip with the live model, controller, service and verifier pipeline" width="32%"/></a>
-<a href="assets/fovea-trace.webp"><img src="assets/fovea-trace.webp" alt="Fovea execution trace: every stage attributed to the model, controller, service or verifier" width="32%"/></a>
-<a href="assets/fovea-evaluation.webp"><img src="assets/fovea-evaluation.webp" alt="Fovea evaluation: policy violations fall from 38% with a plain form to 0% under the controller" width="32%"/></a>
+<a href="assets/fovea-order-desk.webp"><img src="assets/fovea-order-desk.webp" alt="Fovea Order Desk: order slip with the live model, controller, service and verifier pipeline" width="32%"/></a> <a href="assets/fovea-trace.webp"><img src="assets/fovea-trace.webp" alt="Fovea execution trace: every stage attributed to the model, controller, service or verifier" width="32%"/></a> <a href="assets/fovea-evaluation.webp"><img src="assets/fovea-evaluation.webp" alt="Fovea evaluation: policy violations fall from 38% with a plain form to 0% under the controller" width="32%"/></a><br/>
 <sub>Order Desk with the live pipeline · execution trace · evaluation</sub>
 
 </td>
