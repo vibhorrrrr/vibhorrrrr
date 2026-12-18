@@ -173,12 +173,12 @@ Python · PyTorch · FastAPI
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://github.com/SaladWAV/Fovea-Technologies"><img src="assets/fovea-architecture.svg" alt="Fovea architecture: model proposes, controller authorises, service executes, verifier confirms" width="100%"/></a>
+<a href="https://github.com/SaladWAV/Fovea-Technologies"><img src="assets/fovea-dashboard.webp" alt="Fovea customer dashboard for Sunrise Bakery: pickups and today's breads with live prices and allergens" width="100%"/></a>
 
 ### [Fovea](https://github.com/SaladWAV/Fovea-Technologies)
 **AI agents that can act, without letting the model authorise itself.** The model proposes a tool call, a deny-by-default controller runs seven checks, the service executes and an **independent verifier** re-reads the database. Includes prompt-injection tests and a 15-scenario evaluation. *Built with @SaladWAV.*
 
-`0% policy violations vs 38% for a plain form` `22 tests`
+`0% policy violations vs 38% for a plain form` `144 tests`
 
 FastAPI · PostgreSQL + pgvector · React · Claude / Gemini
 
