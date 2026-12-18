@@ -95,6 +95,18 @@ Overall, blind-run noise fell from **33 spurious edges to 2 defensible ones**.
 <tr>
 <td width="50%" valign="top">
 
+<a href="https://omnitrix-chronicles.vercel.app"><img src="https://raw.githubusercontent.com/vibhorrrrr/Omnitrix-Chronicles/main/docs/screenshots/campaign-lobby.png" alt="Omnitrix Chronicles campaign lobby with live chat, NPC narration, dice and quests" width="100%"/></a>
+
+### [Omnitrix Chronicles](https://github.com/vibhorrrrr/Omnitrix-Chronicles)
+**A multiplayer tabletop RPG you can play with friends.** Characters and alien transformations, turn-based combat with **server-rolled dice** and enemy AI, and a **Game Master toolkit** (narration, NPCs, quest chains, group encounters). A sequence-numbered event log lets dropped players recover exactly what they missed.
+
+`119 tests` `full campaign run in CI` `demo campaign included`
+
+[**▶ Play live**](https://omnitrix-chronicles.vercel.app) · Next.js 16 · PostgreSQL · Socket.IO
+
+</td>
+<td width="50%" valign="top">
+
 <a href="https://github.com/vibhorrrrr/fintel-ai"><img src="https://raw.githubusercontent.com/vibhorrrrr/fintel-ai/main/docs/home.webp" alt="Fintel" width="100%"/></a>
 
 ### [Fintel](https://github.com/vibhorrrrr/fintel-ai)
@@ -105,6 +117,8 @@ Overall, blind-run noise fell from **33 spurious edges to 2 defensible ones**.
 [**▶ Live demo**](https://fintel-ai.onrender.com) · Next.js 16 · TypeScript
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 <a href="https://github.com/vibhorrrrr/SecondOrder"><img src="https://raw.githubusercontent.com/vibhorrrrr/SecondOrder/main/docs/images/home.webp" alt="SecondOrder" width="100%"/></a>
@@ -117,8 +131,6 @@ Overall, blind-run noise fell from **33 spurious edges to 2 defensible ones**.
 [**▶ Live demo**](https://second-order-45sf.onrender.com) · React 19 · TypeScript
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 <a href="https://github.com/vibhorrrrr/F1-Intelligence-Suite"><img src="https://raw.githubusercontent.com/vibhorrrrr/F1-Intelligence-Suite/main/docs/images/strategy.webp" alt="F1 Intelligence Suite" width="100%"/></a>
@@ -129,6 +141,46 @@ Overall, blind-run noise fell from **33 spurious edges to 2 defensible ones**.
 `0.733s lap MAE vs 0.990s baseline · 5,991 laps` `⭐ 7`
 
 [**▶ Live demo**](https://f1-intelligence-suite.onrender.com) · Python · Plotly Dash
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://contractiq-vibhor.vercel.app"><img src="https://raw.githubusercontent.com/vibhorrrrr/ContractIQ/main/docs/home.webp" alt="ContractIQ contract review" width="100%"/></a>
+
+### [ContractIQ](https://github.com/vibhorrrrr/ContractIQ)
+**Contract risk review in the browser.** 21 red-flag rules that quote the exact clause as evidence, scoring from the reader's side of the deal, and an optional AI review whose quotes are **verified against the contract text**.
+
+`78.2% macro F1 on CUAD (held-out test split)`
+
+[**▶ Live demo**](https://contractiq-vibhor.vercel.app) · Next.js · TypeScript
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://github.com/Agilesh23/SFD-Solar-Flare-Detector"><img src="https://raw.githubusercontent.com/Agilesh23/SFD-Solar-Flare-Detector/main/docs/dashboard.gif" alt="Solar Flare Detector live dashboard" width="100%"/></a>
+
+### [Solar Flare Detector](https://github.com/Agilesh23/SFD-Solar-Flare-Detector)
+**Space weather on ISRO Aditya-L1 telemetry.** A physics solver turns X-ray fluxes into GOES-equivalent flux for **flare nowcasting**, a blended **LSTM + gradient-boosting** model forecasts ahead, and **KS/TSS drift monitoring** watches the inputs. *Built with @Agilesh23.*
+
+`1 Hz ingestion` `live WebSocket dashboard`
+
+Python · PyTorch · FastAPI
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://github.com/SaladWAV/Fovea-Technologies"><img src="assets/fovea-architecture.svg" alt="Fovea architecture: model proposes, controller authorises, service executes, verifier confirms" width="100%"/></a>
+
+### [Fovea](https://github.com/SaladWAV/Fovea-Technologies)
+**AI agents that can act, without letting the model authorise itself.** The model proposes a tool call, a deny-by-default controller runs seven checks, the service executes and an **independent verifier** re-reads the database. Includes prompt-injection tests and a 15-scenario evaluation. *Built with @SaladWAV.*
+
+`0% policy violations vs 38% for a plain form` `22 tests`
+
+FastAPI · PostgreSQL + pgvector · React · Claude / Gemini
 
 </td>
 <td width="50%" valign="top">
@@ -142,31 +194,18 @@ Overall, blind-run noise fell from **33 spurious edges to 2 defensible ones**.
 
 Python · FAISS · Flask · Twilio
 
-<br/>
-
-<a href="https://github.com/vibhorrrrr/Omnitrix-Chronicles"><img src="https://img.shields.io/badge/🟢_Omnitrix_Chronicles-Multiplayer_tabletop_RPG-131715?style=for-the-badge&labelColor=5bc98a" alt="Omnitrix Chronicles" /></a>
-
-### [Omnitrix Chronicles](https://github.com/vibhorrrrr/Omnitrix-Chronicles)
-**A multiplayer tabletop RPG you can play with friends.** Characters and alien transformations, turn-based combat with **server-rolled dice** and enemy AI, and a **Game Master toolkit** (narration, NPCs, quest chains, group encounters). A sequence-numbered event log lets dropped players recover exactly what they missed.
-
-`119 tests` `full campaign run in CI` `demo campaign included`
-
-[**▶ Play live**](https://omnitrix-chronicles.vercel.app) · Next.js 16 · PostgreSQL · Socket.IO
-
 </td>
 </tr>
 </table>
 
 <details>
-<summary><b>🧪 More: space weather, causal-inference labs, contract AI</b></summary>
+<summary><b>🧪 More: causal-inference labs and simulations</b></summary>
 <br/>
 
 | Project | What it shows |
 |---|---|
-| [Solar Flare Detector](https://github.com/Agilesh23/SFD-Solar-Flare-Detector) | Space-weather pipeline on ISRO Aditya-L1 telemetry: a physics solver for GOES-equivalent flux, flare nowcasting, LSTM + gradient-boosting forecasts and KS/TSS drift monitoring. *Built with @Agilesh23.* [▶ demo](https://github.com/Agilesh23/SFD-Solar-Flare-Detector#readme) |
 | [counterfactual-lab](https://github.com/vibhorrrrr/counterfactual-lab) | Difference-in-Differences with parallel-trend checks and bootstrap CIs. It recovers a known effect of **+4.84 (95% CI 3.79–5.85)**. |
 | [placebo_causal_lab](https://github.com/vibhorrrrr/placebo_causal_lab) | Falsification by design: placebo-time and placebo-group tests against an **empirical null** built from 500+ fake interventions. |
-| [ContractIQ](https://github.com/vibhorrrrr/ContractIQ) | Contract risk review in the browser: 21 red-flag rules with verbatim evidence, perspective-aware scoring and a Claude review whose quotes are verified against the text. [▶ live](https://contractiq-vibhor.vercel.app) |
 | [dating-retention-lab](https://github.com/vibhorrrrr/dating-retention-lab) | A simulation of what happens when a dating app optimises its matcher for retention instead of relationships. |
 | [AI-ML-DS](https://github.com/vibhorrrrr/AI-ML-DS) | Notebooks from music analytics to world-happiness modelling. |
 
