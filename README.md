@@ -188,6 +188,20 @@ FastAPI · PostgreSQL + pgvector · React · Claude / Gemini
 </td>
 <td width="50%" valign="top">
 
+<a href="https://shift-ml.vercel.app"><img src="https://raw.githubusercontent.com/vibhorrrrr/SHIFT/main/docs/results.webp" alt="SHIFT report: the model breaks under scale shift, with ranked failures and a stress map" width="100%"/></a>
+
+### [SHIFT](https://github.com/vibhorrrrr/SHIFT)
+**Find where a trained model breaks.** Seeded distribution shifts (noise, missing values, scale and mean shifts, unseen categories, subgroup and temporal splits) re-score the model and rank its failures, backed by **KS / chi-square tests with Bonferroni correction**, PSI, a **domain-classifier AUC**, calibration and subgroup gaps. CPU only, no external AI APIs.
+
+`37 seeded scenarios` `breast-cancer F1 0.954 → 0.000 under a 2× scale shift` `13 tests`
+
+[**▶ Live demo**](https://shift-ml.vercel.app) · Python · scikit-learn · FastAPI · React
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+
 <a href="https://github.com/vibhorrrrr/VAJRA"><img src="https://img.shields.io/badge/⚖️_VAJRA-Multilingual_legal_RAG_on_WhatsApp-131715?style=for-the-badge&labelColor=f0b440" alt="VAJRA" /></a>
 
 ### [VAJRA](https://github.com/vibhorrrrr/VAJRA)
