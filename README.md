@@ -214,7 +214,7 @@ Python · FAISS · Flask · Twilio
 </td>
 <td width="50%" valign="top">
 
-<a href="https://github.com/vibhorrrrr/twokey"><img src="https://img.shields.io/badge/🔑_twokey-The_two--person_rule_for_AI_agents-131715?style=for-the-badge&labelColor=f0b440" alt="twokey" /></a>
+<a href="https://github.com/vibhorrrrr/twokey"><img src="https://raw.githubusercontent.com/vibhorrrrr/twokey/main/docs/demo.png" alt="twokey: a prompt-injected agent's proposals checked by the gate; the transfer waits for confirmation and is verified, injected calls are rejected" width="100%"/></a>
 
 ### [twokey](https://github.com/vibhorrrrr/twokey)
 **AI agents that can't act alone.** The model only proposes a tool call; a deny-by-default gate checks policy and roles, writes wait for a person to confirm the **exact arguments** (single-use, hash-bound token), run once with an idempotency key, and must pass an **independent verifier**. Adapters for Claude and OpenAI.
