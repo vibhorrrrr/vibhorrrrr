@@ -200,7 +200,7 @@ FastAPI · PostgreSQL + pgvector · React · Claude / Gemini
 </td>
 </tr>
 <tr>
-<td colspan="2" valign="top">
+<td width="50%" valign="top">
 
 <a href="https://github.com/vibhorrrrr/VAJRA"><img src="https://img.shields.io/badge/⚖️_VAJRA-Multilingual_legal_RAG_on_WhatsApp-131715?style=for-the-badge&labelColor=f0b440" alt="VAJRA" /></a>
 
@@ -210,6 +210,18 @@ FastAPI · PostgreSQL + pgvector · React · Claude / Gemini
 `~7s median latency` `4.5 / 5 answer accuracy` `🎤 ICNARI 2026, NIT Patna`
 
 Python · FAISS · Flask · Twilio
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://github.com/vibhorrrrr/twokey"><img src="https://img.shields.io/badge/🔑_twokey-The_two--person_rule_for_AI_agents-131715?style=for-the-badge&labelColor=f0b440" alt="twokey" /></a>
+
+### [twokey](https://github.com/vibhorrrrr/twokey)
+**AI agents that can't act alone.** The model only proposes a tool call; a deny-by-default gate checks policy and roles, writes wait for a person to confirm the **exact arguments** (single-use, hash-bound token), run once with an idempotency key, and must pass an **independent verifier**. Adapters for Claude and OpenAI.
+
+`attack benchmark: 0/13 got through` `29 tests` `pip install twokey-agents`
+
+[**📦 PyPI**](https://pypi.org/project/twokey-agents/) · Python · Pydantic
 
 </td>
 </tr>
